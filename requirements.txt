@@ -1,0 +1,7 @@
+langchain
+streamlit
+beautifulsoup4
+requests
+spacy
+transformers
+sqlite3
